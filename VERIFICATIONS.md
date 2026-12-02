@@ -262,3 +262,20 @@ Each entry evaluates the league against the four defined criteria:
   * Criteria 2: Yes
   * Criteria 3: Yes
   * Criteria 4: Yes
+
+---
+
+## WW EuroLeague
+
+* **Classification Status**: `Professional`
+* **Governing Body**: Euroleague Basketball / Euroleague Commercial Assets (ECA)
+* **Information Data Sources**:
+  * [EuroLeague Official Website](https://www.euroleaguebasketball.net/en/euroleague/)
+  * [EuroLeague on Wikipedia](https://en.wikipedia.org/wiki/EuroLeague)
+* **Verbatim Excerpt**:
+  > "The EuroLeague is a Europe's professional basketball club competition. The league is widely recognised as the top-tier and the most prestigious men's basketball league in Europe. The league consists of 20 teams, of which 16 are given long-term licences and wild cards, making the league a semi-closed league. The league was first organized by FIBA in 1958, subsequently by ULEB in 2000 and then solely by Euroleague Basketball." [Source: [EuroLeague on Wikipedia](https://en.wikipedia.org/wiki/EuroLeague#:~:text=The%20EuroLeague%20is%20a%20Europe's%20professional%20basketball%20club%20competition.)]
+* **Criteria Verification**:
+  * Criteria 1: Yes
+  * Criteria 2: Yes
+  * Criteria 3: Yes
+  * Criteria 4: Yes

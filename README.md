@@ -17,6 +17,7 @@
   - [TW Taiwan Professional Basketball League (TPBL)](#tw-taiwan-professional-basketball-league-tpbl)
   - [US National Basketball Association (NBA)](#us-national-basketball-association-nba)
   - [VN Vietnam Basketball Association (VBA)](#vn-vietnam-basketball-association-vba)
+  - [WW EuroLeague](#ww-euroleague)
 - [Appendix](#appendix)
   - [Definitions](#definitions)
   - [Decisions](#decisions)
@@ -32,7 +33,7 @@
 
 ## Introduction
 
-A curated directory of professional men's basketball leagues in the continental regions of Australia, East Asia, North America, Oceania and Southeast Asia.
+A curated directory of professional men's basketball leagues in the continental regions of Australia, East Asia, Europe, North America, Oceania and Southeast Asia (including worldwide leagues spanning three or more countries).
 
 This directory is limited to metadata. Each piece of information was verified by a person-in-the-loop. Despite this verification of metadata, the information on record may need to be updated over time, and for more details please take a look at the Appendix's [List of Reasons for Stale URLs](#list-of-reasons-for-stale-urls). In addition, the directory is expected to grow over time based on the following dimensions:
 1. The number of leagues covered
@@ -237,6 +238,21 @@ This directory is limited to metadata. Each piece of information was verified by
 
 [↑ Back to ToC](#table-of-contents)
 
+### WW EuroLeague
+
+- [Website Home](https://www.euroleaguebasketball.net/en/euroleague/)
+- [Website Players Directory](https://www.euroleaguebasketball.net/en/euroleague/players/)
+- [Website Teams Directory](https://www.euroleaguebasketball.net/en/euroleague/teams/)
+- [Website News](https://www.euroleaguebasketball.net/en/euroleague/news/)
+- [YouTube](https://www.youtube.com/@euroleague)
+- [Instagram](https://www.instagram.com/euroleague/)
+- [TikTok](https://www.tiktok.com/@euroleague)
+- [Threads](https://www.threads.com/@euroleague)
+- [X](https://x.com/EuroLeague)
+- [Facebook](https://www.facebook.com/TheEuroLeague)
+
+[↑ Back to ToC](#table-of-contents)
+
 ## Appendix
 
 ### Definitions
@@ -252,6 +268,7 @@ This is not a complete list of all the decisions made in the preparation of this
 #### Conventions
 
 1. ISO 3166-1 is used to annotate the region/country/territory of the leagues.
+2. `WW` (Worldwide) is used to annotate leagues spanning three or more countries.
 
 #### Criterias
 
@@ -278,6 +295,7 @@ This is not a complete list of all the decisions made in the preparation of this
 | TW Taiwan | Taiwan Professional Basketball League (TPBL) | Professional | Yes | Yes | Yes | Yes |
 | US United States | National Basketball Association (NBA) | Professional | Yes | Yes | Yes | Yes |
 | VN Vietnam | Vietnam Basketball Association (VBA) | Professional | Yes | Yes | Yes | Yes |
+| WW Worldwide | EuroLeague | Professional | Yes | Yes | Yes | Yes |
 
 [↑ Back to ToC](#table-of-contents)
 
