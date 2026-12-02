@@ -15,6 +15,7 @@
   - [PH Philippine Basketball Association (PBA)](#ph-philippine-basketball-association-pba)
   - [TH Basketball Thai League (TBL)](#th-basketball-thai-league-tbl)
   - [TW Taiwan Professional Basketball League (TPBL)](#tw-taiwan-professional-basketball-league-tpbl)
+  - [US National Basketball Association (NBA)](#us-national-basketball-association-nba)
   - [VN Vietnam Basketball Association (VBA)](#vn-vietnam-basketball-association-vba)
 - [Appendix](#appendix)
   - [Definitions](#definitions)
@@ -31,7 +32,7 @@
 
 ## Introduction
 
-A curated directory of professional men's basketball leagues in the continental regions of Australia, East Asia, Oceania and Southeast Asia.
+A curated directory of professional men's basketball leagues in the continental regions of Australia, East Asia, North America, Oceania and Southeast Asia.
 
 This directory is limited to metadata. Each piece of information was verified by a person-in-the-loop. Despite this verification of metadata, the information on record may need to be updated over time, and for more details please take a look at the Appendix's [List of Reasons for Stale URLs](#list-of-reasons-for-stale-urls). In addition, the directory is expected to grow over time based on the following dimensions:
 1. The number of leagues covered
@@ -206,6 +207,21 @@ This directory is limited to metadata. Each piece of information was verified by
 
 [↑ Back to ToC](#table-of-contents)
 
+### US National Basketball Association (NBA)
+
+- [Website Home](https://www.nba.com)
+- [Website Players Directory](https://www.nba.com/players)
+- [Website Teams Directory](https://www.nba.com/teams)
+- [Website News](https://www.nba.com/news)
+- [YouTube](https://www.youtube.com/@NBA)
+- [Instagram](https://www.instagram.com/nba/)
+- [TikTok](https://www.tiktok.com/@nba)
+- [Threads](https://www.threads.com/@nba)
+- [X](https://x.com/NBA)
+- [Facebook](https://www.facebook.com/nba/)
+
+[↑ Back to ToC](#table-of-contents)
+
 ### VN Vietnam Basketball Association (VBA)
 
 - [Website Home](https://vba.vn)
@@ -260,6 +276,7 @@ This is not a complete list of all the decisions made in the preparation of this
 | SG Singapore | National Basketball League (NBL) | Not Professional | Yes | No | No | Yes |
 | TH Thailand | Basketball Thai League (TBL) | Professional | Yes | Yes | Yes | Yes |
 | TW Taiwan | Taiwan Professional Basketball League (TPBL) | Professional | Yes | Yes | Yes | Yes |
+| US United States | National Basketball Association (NBA) | Professional | Yes | Yes | Yes | Yes |
 | VN Vietnam | Vietnam Basketball Association (VBA) | Professional | Yes | Yes | Yes | Yes |
 
 [↑ Back to ToC](#table-of-contents)

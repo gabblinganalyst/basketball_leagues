@@ -231,6 +231,23 @@ Each entry evaluates the league against the four defined criteria:
 
 ---
 
+## US National Basketball Association (NBA)
+
+* **Classification Status**: `Professional`
+* **Governing Body**: National Basketball Association (NBA) / NBA Board of Governors
+* **Information Data Sources**:
+  * [NBA Official Website](https://www.nba.com)
+  * [National Basketball Association on Wikipedia](https://en.wikipedia.org/wiki/National_Basketball_Association)
+* **Verbatim Excerpt**:
+  > "The National Basketball Association (NBA) is a professional basketball league in North America composed of 30 teams. The NBA is one of the major professional sports leagues in the United States and Canada and is considered the premier basketball league in the world. The league is headquartered in New York City and Secaucus, New Jersey." [Source: [National Basketball Association on Wikipedia](https://en.wikipedia.org/wiki/National_Basketball_Association#:~:text=The%20National%20Basketball%20Association%20(NBA)%20is%20a%20professional%20basketball%20league%20in%20North%20America%20composed%20of%2030%20teams.)]
+* **Criteria Verification**:
+  * Criteria 1: Yes
+  * Criteria 2: Yes
+  * Criteria 3: Yes
+  * Criteria 4: Yes
+
+---
+
 ## VN Vietnam Basketball Association (VBA)
 
 * **Classification Status**: `Professional`
