@@ -44,6 +44,23 @@ Each entry evaluates the league against the four defined criteria:
 
 ---
 
+## ES Asociación de Clubs de Baloncesto (ACB)
+
+* **Classification Status**: `Professional`
+* **Governing Body**: Asociación de Clubs de Baloncesto (ACB) / Federación Española de Baloncesto (FEB)
+* **Information Data Sources**:
+  * [Liga ACB Official Website](https://www.acb.com)
+  * [Liga ACB on Wikipedia](https://en.wikipedia.org/wiki/Liga_ACB)
+* **Verbatim Excerpt**:
+  > "The Liga ACB, known as Liga Endesa for sponsorship reasons, is the top professional basketball division of the Spanish basketball league system. Administered by the Asociación de Clubs de Baloncesto (ACB), Liga ACB is contested by 18 teams, with the two lowest-placed teams relegated to the Primera FEB and replaced by the top team in that division plus the winner of the promotion playoffs." [Source: [Liga ACB on Wikipedia](https://en.wikipedia.org/wiki/Liga_ACB)]
+* **Criteria Verification**:
+  * Criteria 1: Yes
+  * Criteria 2: Yes
+  * Criteria 3: Yes
+  * Criteria 4: Yes
+
+---
+
 ## HK Basketball Association of Hong Kong, China (BAHKC)
 
 * **Classification Status**: `Not Professional`

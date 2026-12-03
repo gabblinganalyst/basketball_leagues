@@ -6,6 +6,7 @@
 - [Professional Men's Basketball Leagues](#professional-mens-basketball-leagues)
   - [AU National Basketball League (NBL)](#au-national-basketball-league-nbl)
   - [CN Chinese Basketball Association (CBA)](#cn-chinese-basketball-association-cba)
+  - [ES Asociación de Clubs de Baloncesto (ACB)](#es-asociación-de-clubs-de-baloncesto-acb)
   - [ID Indonesian Basketball League (IBL)](#id-indonesian-basketball-league-ibl)
   - [JP Japan Professional Basketball League (B.LEAGUE)](#jp-japan-professional-basketball-league-bleague)
   - [KR Korean Basketball League (KBL)](#kr-korean-basketball-league-kbl)
@@ -70,6 +71,21 @@ This directory is limited to metadata. Each piece of information was verified by
 - Threads: No account
 - X: No account
 - Facebook: No account
+
+[↑ Back to ToC](#table-of-contents)
+
+### ES Asociación de Clubs de Baloncesto (ACB)
+
+- [Website Home](https://www.acb.com)
+- [Website Players Directory](https://www.acb.com/es/liga/estadisticas/estadisticas-de-jugador)
+- [Website Teams Directory](https://www.acb.com/es/liga/equipos)
+- [Website News](https://www.acb.com/es/liga/noticias)
+- [YouTube](https://www.youtube.com/@acbcom)
+- [Instagram](https://www.instagram.com/acbcom/)
+- [TikTok](https://www.tiktok.com/@acb)
+- Threads: No account
+- [X](https://x.com/ACBCOM)
+- [Facebook](https://www.facebook.com/ACBCOM)
 
 [↑ Back to ToC](#table-of-contents)
 
@@ -282,6 +298,7 @@ This is not a complete list of all the decisions made in the preparation of this
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | AU Australia | National Basketball League (NBL) | Professional | Yes | Yes | Yes | Yes |
 | CN China | Chinese Basketball Association (CBA) | Professional | Yes | Yes | Yes | Yes |
+| ES Spain | Asociación de Clubs de Baloncesto (ACB) | Professional | Yes | Yes | Yes | Yes |
 | HK Hong Kong | Basketball Association of Hong Kong, China (BAHKC) | Not Professional | Yes | No | No | Yes |
 | ID Indonesia | Indonesian Basketball League (IBL) | Professional | Yes | Yes | Yes | Yes |
 | JP Japan | Japan Professional Basketball League (B.LEAGUE) | Professional | Yes | Yes | Yes | Yes |
