@@ -1,0 +1,9 @@
+{
+  "ignores": [
+    {
+      "check": "P6",
+      "path": "teams/MN-Mongolian_Basketball_Association-MBA.md",
+      "reason": "Public official team Facebook profile URL contains a numeric profile ID that triggers Luhn regex false positives"
+    }
+  ]
+}

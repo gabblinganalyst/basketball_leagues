@@ -1,7 +1,7 @@
 # Security Policy
 
 ## Scope
-This repository covers the curated men's professional basketball league directory (`README.md`), league classification verification records and scraping allowability audits (`VERIFICATIONS.md`), per-league team metadata (`teams/*.md`), and local-only agent rules/skills.
+This repository covers the curated men's professional basketball league directory (`README.md`), per-league team metadata (`teams/*.md`), and published daily recap Markdown updates (`daily_updates/`).
 
 ## Secrets & Sensitive Data
 - Never commit API keys, OAuth tokens (`token_slides.json`), `credentials.json`, private keys, or `.env` files.

@@ -31,6 +31,7 @@
   - [Not Professional Men's Basketball Leagues](#not-professional-mens-basketball-leagues)
     - [HK Basketball Association of Hong Kong, China (BAHKC)](#hk-basketball-association-of-hong-kong-china-bahkc)
     - [SG National Basketball League (NBL)](#sg-national-basketball-league-nbl)
+- [Security & License](#security--license)
 
 ## Introduction
 
@@ -137,8 +138,8 @@ This directory is limited to metadata. Each piece of information was verified by
 ### MN Mongolian Basketball Association (MBA)
 
 - [Website Home](https://mongolia.basketball)
-- [Website Players Directory](https://mongolia.basketball/en/schedule)
-- [Website Teams Directory](https://mongolia.basketball/en/teams)
+- [Website Players Directory](https://mongolia.basketball/en/stats)
+- [Website Teams Directory](https://mongolia.basketball/en/competitions/league/teams)
 - [Website News](https://mongolia.basketball/en/news)
 - YouTube: No account
 - [Instagram](https://www.instagram.com/mba.theleague/)
@@ -391,5 +392,12 @@ This section includes metadata for leagues which did not satisfy the [criterias]
 - Threads: No account
 - X: No account
 - [Facebook](https://facebook.com/bas.org.sg)
+
+[↑ Back to ToC](#table-of-contents)
+
+## Security & License
+
+- Security policy: see [SECURITY.md](SECURITY.md).
+- License: see [LICENSE.md](LICENSE.md).
 
 [↑ Back to ToC](#table-of-contents)
